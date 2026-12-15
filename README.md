@@ -11,7 +11,15 @@
 
 `sparehash-cli` is [SpareHash](https://sparehash.com) without a window: it uses spare CPU time to mine Monero (XMR) and pays you for it. You choose the CPU limit and whether it runs around the clock or only while the machine is idle, and you can stop or unpair it at any time. Earnings, devices and payouts are managed on <https://sparehash.com>. Looking for the desktop app? See [sparehash-desktop](https://github.com/Sparehash/sparehash-desktop).
 
-## Download (v0.1.1)
+## Install
+
+Pick one:
+
+- **GitHub Releases:** prebuilt binaries for Linux, macOS and Windows (below), <https://github.com/Sparehash/sparehash-cli/releases/latest>
+- **Docker:** `docker pull ghcr.io/sparehash/sparehash-cli:latest`, see [Docker](#docker) below
+- **Desktop app:** prefer a window? Get [SpareHash for Windows, macOS and Linux](https://github.com/Sparehash/sparehash-desktop/releases/latest)
+
+### Download (v0.1.1)
 
 | System | File | Size | SHA-256 |
 | --- | --- | --- | --- |
@@ -50,8 +58,12 @@ Multi-arch image (`linux/amd64`, `linux/arm64`): [`ghcr.io/sparehash/sparehash-c
 
 ## Links
 
-- Docs: <https://sparehash.com/docs>
+- Releases: <https://github.com/Sparehash/sparehash-cli/releases> · Changelog: [CHANGELOG.md](https://github.com/Sparehash/sparehash-cli/blob/main/CHANGELOG.md)
+- Docker image: <https://github.com/orgs/Sparehash/packages/container/package/sparehash-cli>
+- Desktop app: <https://github.com/Sparehash/sparehash-desktop>
+- Docs: <https://sparehash.com/docs/headless>
 - Website: <https://sparehash.com>
+- Issues: <https://github.com/Sparehash/sparehash-cli/issues>
 - Support: support@sparehash.com
 
 ## Licence notices
