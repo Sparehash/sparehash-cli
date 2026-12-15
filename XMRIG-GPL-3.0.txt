@@ -1,0 +1,44 @@
+THIRD-PARTY ENGINE LICENSE NOTICE — XMRig (GNU General Public License v3.0)
+=============================================================================
+
+SpareHash Desktop supervises the unmodified open-source XMRig mining engine
+strictly as a separate OS child process. XMRig code is NOT linked into the
+SpareHash Desktop Go binary.
+
+Project:   XMRig (https://github.com/xmrig/xmrig)
+Version:   6.22.2
+Copyright: Copyright (c) 2018-2025 SChernykh <https://github.com/SChernykh>
+           Copyright (c) 2016-2025 XMRig     <https://github.com/xmrig>, <support@xmrig.com>
+License:   GNU General Public License, version 3 (GPL-3.0-or-later)
+
+CORRESPONDING SOURCE OFFER (GPL-3.0 Section 6)
+----------------------------------------------
+In compliance with Section 6 of the GNU General Public License v3.0, the exact
+corresponding source code and build scripts for the pinned XMRig 6.22.2 release
+used by SpareHash Desktop are permanently available at:
+
+  - Official upstream tag: https://github.com/xmrig/xmrig/releases/tag/v6.22.2
+  - Official source archive: https://github.com/xmrig/xmrig/archive/refs/tags/v6.22.2.tar.gz
+  - SpareHash open-source mirror: https://sparehash.com/open-source
+
+You may also request a copy of the corresponding source code by contacting
+support@sparehash.com.
+
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+Everyone is permitted to copy and distribute verbatim copies of this license
+document, but changing it is not allowed.
+
+XMRig is free software: you can redistribute it and/or modify it under the
+terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version.
+
+XMRig is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR
+A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License along with
+this program. If not, see <https://www.gnu.org/licenses/>.

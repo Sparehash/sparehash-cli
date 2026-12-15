@@ -1,0 +1,13 @@
+SpareHash Desktop and the SpareHash headless miner (sparehash-cli)
+Copyright (c) 2026 Kewlify LLC. All rights reserved.
+
+The SpareHash installers and container image published from this repository are
+provided in binary form under the SpareHash Terms of Service:
+https://sparehash.com/terms
+
+Third-party software
+--------------------
+The mining engine that SpareHash runs is XMRig, which is licensed under the
+GNU General Public License, version 3 or later. XMRig runs as a separate
+process and is not linked into SpareHash. The full licence text and the
+written offer of corresponding source are in XMRIG-GPL-3.0.txt.
