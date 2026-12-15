@@ -10,4 +10,4 @@ Rebuilt with a clean build path; no private source paths are embedded in the bin
 
 ## 0.1.0 - 2026-12-15
 
-First public release: Linux, macOS and Windows binaries (amd64, arm64) and the Docker image.
+Superseded by 0.1.1. The 0.1.0 release and image were withdrawn because they embedded private build paths.
