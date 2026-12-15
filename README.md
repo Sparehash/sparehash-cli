@@ -5,6 +5,8 @@
 <p align="center"><strong>The SpareHash miner for servers, NAS boxes and headless machines.</strong></p>
 
 <p align="center">
+  <a href="https://www.npmjs.com/package/@sparehash/cli"><img src="https://img.shields.io/npm/v/@sparehash/cli.svg" alt="npm"></a>
+  <a href="https://pypi.org/project/sparehash-cli/"><img src="https://img.shields.io/pypi/v/sparehash-cli.svg" alt="PyPI"></a>
   <a href="https://github.com/Sparehash/sparehash-cli/releases/latest"><img src="https://img.shields.io/github/v/release/Sparehash/sparehash-cli" alt="Release"></a>
   <a href="https://github.com/orgs/Sparehash/packages/container/package/sparehash-cli"><img src="https://img.shields.io/badge/docker-ghcr.io%2Fsparehash%2Fsparehash--cli-blue" alt="Docker image"></a>
 </p>
@@ -13,11 +15,15 @@
 
 ## Install
 
-Pick one:
+| Method | Command |
+|---|---|
+| npm | `npm i -g @sparehash/cli` or `npx @sparehash/cli` ([npm](https://www.npmjs.com/package/@sparehash/cli)) |
+| pip | `pipx install sparehash-cli` or `pip install sparehash-cli` ([PyPI](https://pypi.org/project/sparehash-cli/)) |
+| GitHub Releases | prebuilt binaries for Linux, macOS and Windows, below ([latest](https://github.com/Sparehash/sparehash-cli/releases/latest)) |
+| Docker | `docker pull ghcr.io/sparehash/sparehash-cli:latest`, see [Docker](#docker) |
+| Desktop app | prefer a window? [SpareHash for Windows, macOS and Linux](https://github.com/Sparehash/sparehash-desktop/releases/latest) |
 
-- **GitHub Releases:** prebuilt binaries for Linux, macOS and Windows (below), <https://github.com/Sparehash/sparehash-cli/releases/latest>
-- **Docker:** `docker pull ghcr.io/sparehash/sparehash-cli:latest`, see [Docker](#docker) below
-- **Desktop app:** prefer a window? Get [SpareHash for Windows, macOS and Linux](https://github.com/Sparehash/sparehash-desktop/releases/latest)
+The npm and PyPI packages contain the same binaries as the GitHub release (v0.1.1) and have no install scripts; `packaging/` shows how they are built. The PyPI package is binary-only (platform wheels, no sdist).
 
 ### Download (v0.1.1)
 
@@ -44,6 +50,8 @@ cd sparehash-cli-0.1.1-linux-amd64
 ./sparehash-cli unpair
 ```
 
+Running `sparehash-cli` with no arguments only prints the usage text. Nothing mines, and nothing connects to the network, until you pair with your own account (`pair --accept-terms`) and start `run`.
+
 Options for `pair` and `run`: `--cpu 25|50|75` (default 50), `--always` or `--idle-only`, `--name`, `--data-dir`. Guide: <https://sparehash.com/docs/headless>.
 
 ## Docker
@@ -58,6 +66,8 @@ Multi-arch image (`linux/amd64`, `linux/arm64`): [`ghcr.io/sparehash/sparehash-c
 
 ## Links
 
+- npm: <https://www.npmjs.com/package/@sparehash/cli>
+- PyPI: <https://pypi.org/project/sparehash-cli/>
 - Releases: <https://github.com/Sparehash/sparehash-cli/releases> · Changelog: [CHANGELOG.md](https://github.com/Sparehash/sparehash-cli/blob/main/CHANGELOG.md)
 - Docker image: <https://github.com/orgs/Sparehash/packages/container/package/sparehash-cli>
 - Desktop app: <https://github.com/Sparehash/sparehash-desktop>
