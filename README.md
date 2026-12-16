@@ -23,26 +23,26 @@
 | Docker | `docker pull ghcr.io/sparehash/sparehash-cli:latest`, see [Docker](#docker) |
 | Desktop app | prefer a window? [SpareHash for Windows, macOS and Linux](https://github.com/Sparehash/sparehash-desktop/releases/latest) |
 
-The npm and PyPI packages contain the same binaries as the GitHub release (v0.1.1) and have no install scripts; `packaging/` shows how they are built. The PyPI package is binary-only (platform wheels, no sdist).
+The npm and PyPI packages contain the same binaries as the GitHub release (v0.1.2) and have no install scripts; `packaging/` shows how they are built. The PyPI package is binary-only (platform wheels, no sdist).
 
-### Download (v0.1.1)
+### Download (v0.1.2)
 
 | System | File | Size | SHA-256 |
 | --- | --- | --- | --- |
-| Linux x86-64 | [`sparehash-cli_0.1.1_linux_amd64.tar.gz`](https://github.com/Sparehash/sparehash-cli/releases/download/v0.1.1/sparehash-cli_0.1.1_linux_amd64.tar.gz) | 2.9 MB | `53af03c74715c1ba635fa7e656cda6f30065fe410e05cde71c7cd370994d31aa` |
-| Linux ARM64 | [`sparehash-cli_0.1.1_linux_arm64.tar.gz`](https://github.com/Sparehash/sparehash-cli/releases/download/v0.1.1/sparehash-cli_0.1.1_linux_arm64.tar.gz) | 2.7 MB | `acb9e05eb9b3f64d2b663229251393bb48552385e1718928773ce57e63f0eed7` |
-| macOS Intel | [`sparehash-cli_0.1.1_darwin_amd64.tar.gz`](https://github.com/Sparehash/sparehash-cli/releases/download/v0.1.1/sparehash-cli_0.1.1_darwin_amd64.tar.gz) | 2.9 MB | `fe381c0259d5faa3ec9893e119b08a3d2aa7aa0db7f1882f7a17d192f1592516` |
-| macOS Apple Silicon | [`sparehash-cli_0.1.1_darwin_arm64.tar.gz`](https://github.com/Sparehash/sparehash-cli/releases/download/v0.1.1/sparehash-cli_0.1.1_darwin_arm64.tar.gz) | 2.7 MB | `0618d88c727c7f630f7a897618af3f971bb00ea1ed84ba45b75eb80737eda0a6` |
-| Windows x86-64 | [`sparehash-cli_0.1.1_windows_amd64.zip`](https://github.com/Sparehash/sparehash-cli/releases/download/v0.1.1/sparehash-cli_0.1.1_windows_amd64.zip) | 3.0 MB | `87506c3f88cab9756e4983b91e4cd2cf03149358d462163235dfaf2954ad3bc3` |
-| Windows ARM64 | [`sparehash-cli_0.1.1_windows_arm64.zip`](https://github.com/Sparehash/sparehash-cli/releases/download/v0.1.1/sparehash-cli_0.1.1_windows_arm64.zip) | 2.7 MB | `b0fc528a87db5beeffeb9eea3a931b6f6dd34e0a0444602e2bff2d92b502530a` |
+| Linux x86-64 | [`sparehash-cli_0.1.2_linux_amd64.tar.gz`](https://github.com/Sparehash/sparehash-cli/releases/download/v0.1.2/sparehash-cli_0.1.2_linux_amd64.tar.gz) | 2.9 MB | `e7d1baa40e80cfd9401b56d21c214cfd0c5288d6b4386be576ff6f2e462021a1` |
+| Linux ARM64 | [`sparehash-cli_0.1.2_linux_arm64.tar.gz`](https://github.com/Sparehash/sparehash-cli/releases/download/v0.1.2/sparehash-cli_0.1.2_linux_arm64.tar.gz) | 2.7 MB | `92d82d638a6063a1af734e473778879248dfbc9e29edfaa4dc7f446c7ffb57be` |
+| macOS Intel | [`sparehash-cli_0.1.2_darwin_amd64.tar.gz`](https://github.com/Sparehash/sparehash-cli/releases/download/v0.1.2/sparehash-cli_0.1.2_darwin_amd64.tar.gz) | 2.9 MB | `247abe0c68580be789a9a4ae30e2b2fdced0d2388b718bac541e73b43a01a9c1` |
+| macOS Apple Silicon | [`sparehash-cli_0.1.2_darwin_arm64.tar.gz`](https://github.com/Sparehash/sparehash-cli/releases/download/v0.1.2/sparehash-cli_0.1.2_darwin_arm64.tar.gz) | 2.7 MB | `205eeecd8ef5a9e540001b0376e497e8e1e9781e91d5a7ab5bc9cfc8539839dc` |
+| Windows x86-64 | [`sparehash-cli_0.1.2_windows_amd64.zip`](https://github.com/Sparehash/sparehash-cli/releases/download/v0.1.2/sparehash-cli_0.1.2_windows_amd64.zip) | 3.0 MB | `0aa370e7e731d52b5dc7d4fe84509a5dfefe5473ce51b5d71a05ac709b7a6862` |
+| Windows ARM64 | [`sparehash-cli_0.1.2_windows_arm64.zip`](https://github.com/Sparehash/sparehash-cli/releases/download/v0.1.2/sparehash-cli_0.1.2_windows_arm64.zip) | 2.7 MB | `3f654ed7a99792ba7835ada487b77d8322d61bc5a45866c72dfd593726b74962` |
 
-Checksums are in [`SHA256SUMS`](https://github.com/Sparehash/sparehash-cli/releases/download/v0.1.1/SHA256SUMS).
+Checksums are in [`SHA256SUMS`](https://github.com/Sparehash/sparehash-cli/releases/download/v0.1.2/SHA256SUMS).
 
 ## Quick start
 
 ```sh
-tar xzf sparehash-cli_0.1.1_linux_amd64.tar.gz
-cd sparehash-cli-0.1.1-linux-amd64
+tar xzf sparehash-cli_0.1.2_linux_amd64.tar.gz
+cd sparehash-cli-0.1.2-linux-amd64
 
 ./sparehash-cli pair --accept-terms SH-XXXX-XXXX   # code from Dashboard → Devices
 ./sparehash-cli run                                # mine in the foreground (Ctrl-C to stop)
@@ -78,4 +78,4 @@ Multi-arch image (`linux/amd64`, `linux/arm64`): [`ghcr.io/sparehash/sparehash-c
 
 ## Licence notices
 
-SpareHash is provided under the [Terms of Service](https://sparehash.com/terms) (see [`LICENSE`](LICENSE)). It runs the open-source **XMRig** miner (GPL-3.0) as a separate process. The licence text and the written offer of corresponding source code are in [`XMRIG-GPL-3.0.txt`](XMRIG-GPL-3.0.txt); the source of the pinned release is at <https://github.com/xmrig/xmrig/releases/tag/v6.22.2>.
+SpareHash is provided under the [Terms of Service](https://sparehash.com/terms) (see [`LICENSE`](LICENSE)). Licence texts for the third-party components it bundles, including the written offers of corresponding source code they require, are in [`XMRIG-GPL-3.0.txt`](XMRIG-GPL-3.0.txt) next to `LICENSE`.

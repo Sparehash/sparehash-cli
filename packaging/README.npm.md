@@ -32,7 +32,7 @@ Running `sparehash-cli` with no arguments only prints the usage text. Nothing mi
 
 ## What is in this package
 
-A small Node launcher (`bin/sparehash-cli.js`) that starts the prebuilt binary from the matching platform package: `@sparehash/cli-linux-x64`, `-linux-arm64`, `-darwin-x64`, `-darwin-arm64`, `-win32-x64` or `-win32-arm64`. The binaries are the same files as [GitHub Release v0.1.1](https://github.com/Sparehash/sparehash-cli/releases/tag/v0.1.1) (checksums in `SHA256SUMS`). There are no install scripts, and the launcher makes no network calls.
+A small Node launcher (`bin/sparehash-cli.js`) that starts the prebuilt binary from the matching platform package: `@sparehash/cli-linux-x64`, `-linux-arm64`, `-darwin-x64`, `-darwin-arm64`, `-win32-x64` or `-win32-arm64`. The binaries are the same files as [GitHub Release v0.1.2](https://github.com/Sparehash/sparehash-cli/releases/tag/v0.1.2). There are no install scripts, and the launcher makes no network calls.
 
 ## Links
 
@@ -48,4 +48,4 @@ A small Node launcher (`bin/sparehash-cli.js`) that starts the prebuilt binary f
 
 ## Licence notices
 
-SpareHash is provided under the [Terms of Service](https://sparehash.com/terms) (see `LICENSE`). It runs the open-source **XMRig** miner (GPL-3.0) as a separate process. The licence text and the written offer of corresponding source code are in `XMRIG-GPL-3.0.txt`; the source of the pinned release is at <https://github.com/xmrig/xmrig/releases/tag/v6.22.2>.
+SpareHash is provided under the [Terms of Service](https://sparehash.com/terms) (see `LICENSE`). Licence texts for the third-party components it bundles, including the written offers of corresponding source code they require, ship in this package next to `LICENSE`.

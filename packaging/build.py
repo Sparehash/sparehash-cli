@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Builds the npm and PyPI packages for sparehash-cli from the GitHub release assets.
 
-    python3 build.py 0.1.1 OUTDIR
+    python3 build.py 0.1.2 OUTDIR
 
 The binaries are downloaded from the release and verified against its SHA256SUMS, so the
 registry packages hold exactly the bytes published on GitHub. Output:

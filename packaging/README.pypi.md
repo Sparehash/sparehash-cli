@@ -34,7 +34,7 @@ Running `sparehash-cli` with no arguments only prints the usage text. Nothing mi
 
 ## What is in this package
 
-Platform wheels for Linux (glibc and musl, x86-64 and ARM64), macOS (Intel and Apple Silicon) and Windows (x86-64 and ARM64). Each wheel holds the prebuilt binary, the same file as [GitHub Release v0.1.1](https://github.com/Sparehash/sparehash-cli/releases/tag/v0.1.1) (checksums in `SHA256SUMS`), and a tiny Python entry point (`sparehash-cli`) that starts it. This is a binary-only package: there is no source distribution (sdist), so `pip` needs a matching wheel. Other platforms can use the [GitHub Releases](https://github.com/Sparehash/sparehash-cli/releases/latest) or the Docker image. There are no install scripts, and the entry point makes no network calls.
+Platform wheels for Linux (glibc and musl, x86-64 and ARM64), macOS (Intel and Apple Silicon) and Windows (x86-64 and ARM64). Each wheel holds the prebuilt binary, the same file as [GitHub Release v0.1.2](https://github.com/Sparehash/sparehash-cli/releases/tag/v0.1.2), and a tiny Python entry point (`sparehash-cli`) that starts it. This is a binary-only package: there is no source distribution (sdist), so `pip` needs a matching wheel. Other platforms can use the [GitHub Releases](https://github.com/Sparehash/sparehash-cli/releases/latest) or the Docker image. There are no install scripts, and the entry point makes no network calls.
 
 ## Links
 
@@ -50,4 +50,4 @@ Platform wheels for Linux (glibc and musl, x86-64 and ARM64), macOS (Intel and A
 
 ## Licence notices
 
-SpareHash is provided under the [Terms of Service](https://sparehash.com/terms) (see `LICENSE`). It runs the open-source **XMRig** miner (GPL-3.0) as a separate process. The licence text and the written offer of corresponding source code are in `XMRIG-GPL-3.0.txt`; the source of the pinned release is at <https://github.com/xmrig/xmrig/releases/tag/v6.22.2>.
+SpareHash is provided under the [Terms of Service](https://sparehash.com/terms) (see `LICENSE`). Licence texts for the third-party components it bundles, including the written offers of corresponding source code they require, ship in this package next to `LICENSE`.
