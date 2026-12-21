@@ -2,6 +2,10 @@
 
 Releases: <https://github.com/Sparehash/sparehash-cli/releases>.
 
+## 0.1.3 - 2026-12-21
+
+The pool address now follows the server: every heartbeat answer carries the pool address (and whether it uses TLS), and the CLI saves a change and restarts its miner on it, so the pool can move without re-pairing. A TLS pool address is supported. An answer without the fields (an older server) changes nothing. The npm and PyPI packages and the Docker image are at 0.1.3 too.
+
 ## 0.1.2 - 2026-12-16
 
 Rebuilt from the latest source for all six platforms; the npm and PyPI packages and the Docker image are at 0.1.2 too.

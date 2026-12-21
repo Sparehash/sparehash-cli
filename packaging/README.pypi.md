@@ -34,7 +34,7 @@ Running `sparehash-cli` with no arguments only prints the usage text. Nothing mi
 
 ## What is in this package
 
-Platform wheels for Linux (glibc and musl, x86-64 and ARM64), macOS (Intel and Apple Silicon) and Windows (x86-64 and ARM64). Each wheel holds the prebuilt binary, the same file as [GitHub Release v0.1.2](https://github.com/Sparehash/sparehash-cli/releases/tag/v0.1.2), and a tiny Python entry point (`sparehash-cli`) that starts it. This is a binary-only package: there is no source distribution (sdist), so `pip` needs a matching wheel. Other platforms can use the [GitHub Releases](https://github.com/Sparehash/sparehash-cli/releases/latest) or the Docker image. There are no install scripts, and the entry point makes no network calls.
+Platform wheels for Linux (glibc and musl, x86-64 and ARM64), macOS (Intel and Apple Silicon) and Windows (x86-64 and ARM64). Each wheel holds the prebuilt binary, the same file as [GitHub Release v0.1.3](https://github.com/Sparehash/sparehash-cli/releases/tag/v0.1.3), and a tiny Python entry point (`sparehash-cli`) that starts it. This is a binary-only package: there is no source distribution (sdist), so `pip` needs a matching wheel. Other platforms can use the [GitHub Releases](https://github.com/Sparehash/sparehash-cli/releases/latest) or the Docker image. There are no install scripts, and the entry point makes no network calls.
 
 ## Links
 

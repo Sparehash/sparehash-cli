@@ -32,7 +32,7 @@ Running `sparehash-cli` with no arguments only prints the usage text. Nothing mi
 
 ## What is in this package
 
-A small Node launcher (`bin/sparehash-cli.js`) that starts the prebuilt binary from the matching platform package: `@sparehash/cli-linux-x64`, `-linux-arm64`, `-darwin-x64`, `-darwin-arm64`, `-win32-x64` or `-win32-arm64`. The binaries are the same files as [GitHub Release v0.1.2](https://github.com/Sparehash/sparehash-cli/releases/tag/v0.1.2). There are no install scripts, and the launcher makes no network calls.
+A small Node launcher (`bin/sparehash-cli.js`) that starts the prebuilt binary from the matching platform package: `@sparehash/cli-linux-x64`, `-linux-arm64`, `-darwin-x64`, `-darwin-arm64`, `-win32-x64` or `-win32-arm64`. The binaries are the same files as [GitHub Release v0.1.3](https://github.com/Sparehash/sparehash-cli/releases/tag/v0.1.3). There are no install scripts, and the launcher makes no network calls.
 
 ## Links
 
