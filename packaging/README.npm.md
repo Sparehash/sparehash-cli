@@ -26,13 +26,14 @@ sparehash-cli pair --accept-terms SH-XXXX-XXXX   # code from Dashboard → Devic
 sparehash-cli run                                # mine in the foreground (Ctrl-C to stop)
 sparehash-cli status                             # JSON: account, status, hashrate, earnings
 sparehash-cli unpair
+sparehash-cli retry-engine                       # after security software removed the mining engine
 ```
 
 Running `sparehash-cli` with no arguments only prints the usage text. Nothing mines, and nothing connects to the network, until you pair the machine with your own SpareHash account (`pair --accept-terms`) and start `run`. Options: `--cpu 25|50|75`, `--always` or `--idle-only`, `--name`, `--data-dir`.
 
 ## What is in this package
 
-A small Node launcher (`bin/sparehash-cli.js`) that starts the prebuilt binary from the matching platform package: `@sparehash/cli-linux-x64`, `-linux-arm64`, `-darwin-x64`, `-darwin-arm64`, `-win32-x64` or `-win32-arm64`. The binaries are the same files as [GitHub Release v0.1.3](https://github.com/Sparehash/sparehash-cli/releases/tag/v0.1.3). There are no install scripts, and the launcher makes no network calls.
+A small Node launcher (`bin/sparehash-cli.js`) that starts the prebuilt binary from the matching platform package: `@sparehash/cli-linux-x64`, `-darwin-x64`, `-darwin-arm64` or `-win32-x64`. It runs on Linux and Windows with an x86-64 processor and on macOS 12 or later (Intel and Apple Silicon); ARM Linux and ARM Windows are not supported, because there is no mining engine for them. The binaries are the same files as [GitHub Release v__VERSION__](https://github.com/Sparehash/sparehash-cli/releases/tag/v__VERSION__). There are no install scripts, and the launcher makes no network calls.
 
 ## Links
 

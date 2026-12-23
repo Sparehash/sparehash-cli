@@ -28,13 +28,14 @@ sparehash-cli pair --accept-terms SH-XXXX-XXXX   # code from Dashboard → Devic
 sparehash-cli run                                # mine in the foreground (Ctrl-C to stop)
 sparehash-cli status                             # JSON: account, status, hashrate, earnings
 sparehash-cli unpair
+sparehash-cli retry-engine                       # after security software removed the mining engine
 ```
 
 Running `sparehash-cli` with no arguments only prints the usage text. Nothing mines, and nothing connects to the network, until you pair the machine with your own SpareHash account (`pair --accept-terms`) and start `run`. Options: `--cpu 25|50|75`, `--always` or `--idle-only`, `--name`, `--data-dir`.
 
 ## What is in this package
 
-Platform wheels for Linux (glibc and musl, x86-64 and ARM64), macOS (Intel and Apple Silicon) and Windows (x86-64 and ARM64). Each wheel holds the prebuilt binary, the same file as [GitHub Release v0.1.3](https://github.com/Sparehash/sparehash-cli/releases/tag/v0.1.3), and a tiny Python entry point (`sparehash-cli`) that starts it. This is a binary-only package: there is no source distribution (sdist), so `pip` needs a matching wheel. Other platforms can use the [GitHub Releases](https://github.com/Sparehash/sparehash-cli/releases/latest) or the Docker image. There are no install scripts, and the entry point makes no network calls.
+Platform wheels for Linux (glibc and musl) and Windows with an x86-64 processor and for macOS 12 or later (Intel and Apple Silicon). ARM Linux and ARM Windows are not supported, because there is no mining engine for them; there pip installs a small package that only says so. Each platform wheel holds the prebuilt binary, the same file as [GitHub Release v__VERSION__](https://github.com/Sparehash/sparehash-cli/releases/tag/v__VERSION__), and a tiny Python entry point (`sparehash-cli`) that starts it. This is a binary-only package: there is no source distribution (sdist), There are no install scripts, and the entry point makes no network calls.
 
 ## Links
 

@@ -23,26 +23,26 @@
 | Docker | `docker pull ghcr.io/sparehash/sparehash-cli:latest`, see [Docker](#docker) |
 | Desktop app | prefer a window? [SpareHash for Windows, macOS and Linux](https://github.com/Sparehash/sparehash-desktop/releases/latest) |
 
-The npm and PyPI packages contain the same binaries as the GitHub release (v0.1.3) and have no install scripts; `packaging/` shows how they are built. The PyPI package is binary-only (platform wheels, no sdist).
+The npm and PyPI packages contain the same binaries as the GitHub release (v0.1.4) and have no install scripts; `packaging/` shows how they are built. The PyPI package is binary-only (platform wheels, no sdist).
 
-### Download (v0.1.3)
+### Download (v0.1.4)
 
 | System | File | Size | SHA-256 |
 | --- | --- | --- | --- |
-| Linux x86-64 | [`sparehash-cli_0.1.3_linux_amd64.tar.gz`](https://github.com/Sparehash/sparehash-cli/releases/download/v0.1.3/sparehash-cli_0.1.3_linux_amd64.tar.gz) | 2.7 MB | `1ee17d5108eaf15924c530edf7fd13cdf97db560510c2dc8c32360397ed84175` |
-| Linux ARM64 | [`sparehash-cli_0.1.3_linux_arm64.tar.gz`](https://github.com/Sparehash/sparehash-cli/releases/download/v0.1.3/sparehash-cli_0.1.3_linux_arm64.tar.gz) | 2.5 MB | `ea7a666be120ef82350af21fcbad6d00a5093c2ec13e21f5848a545a1a78a9a2` |
-| macOS Intel | [`sparehash-cli_0.1.3_darwin_amd64.tar.gz`](https://github.com/Sparehash/sparehash-cli/releases/download/v0.1.3/sparehash-cli_0.1.3_darwin_amd64.tar.gz) | 2.8 MB | `09083ce83f1570228b3ad8f0fd42caf8967852f524393019447ef6c334ee495c` |
-| macOS Apple Silicon | [`sparehash-cli_0.1.3_darwin_arm64.tar.gz`](https://github.com/Sparehash/sparehash-cli/releases/download/v0.1.3/sparehash-cli_0.1.3_darwin_arm64.tar.gz) | 2.6 MB | `aa6fe4265282bc924b008cef8f29154b7ba0d456e7b8ad35f8ccf4038bfcb356` |
-| Windows x86-64 | [`sparehash-cli_0.1.3_windows_amd64.zip`](https://github.com/Sparehash/sparehash-cli/releases/download/v0.1.3/sparehash-cli_0.1.3_windows_amd64.zip) | 2.8 MB | `945b82a1d723932e8886b3f3f3d6b2d36004747e381c73c8a597a4417de0e400` |
-| Windows ARM64 | [`sparehash-cli_0.1.3_windows_arm64.zip`](https://github.com/Sparehash/sparehash-cli/releases/download/v0.1.3/sparehash-cli_0.1.3_windows_arm64.zip) | 2.5 MB | `5d270d7458309300cec80de4376c2f130171b4a96fcf406d5b32bd9061e4ad0d` |
+| Linux x86-64 | [`sparehash-cli_0.1.4_linux_amd64.tar.gz`](https://github.com/Sparehash/sparehash-cli/releases/download/v0.1.4/sparehash-cli_0.1.4_linux_amd64.tar.gz) | 3.0 MB | `2d614c3bb73f40484eb580fbe713c1c5a809dceaa3650b2f666ff6a8847d896d` |
+| macOS Intel | [`sparehash-cli_0.1.4_darwin_amd64.tar.gz`](https://github.com/Sparehash/sparehash-cli/releases/download/v0.1.4/sparehash-cli_0.1.4_darwin_amd64.tar.gz) | 2.9 MB | `72f1a976f19d0e1594d0aa21ea5c708959ef5e6208bedf7954c489e34f897edd` |
+| macOS Apple Silicon | [`sparehash-cli_0.1.4_darwin_arm64.tar.gz`](https://github.com/Sparehash/sparehash-cli/releases/download/v0.1.4/sparehash-cli_0.1.4_darwin_arm64.tar.gz) | 2.7 MB | `f0a312f972dbf2f30da45c6eeb011239b76d3244ede7c2b3e2875d1778488125` |
+| Windows x86-64 | [`sparehash-cli_0.1.4_windows_amd64.zip`](https://github.com/Sparehash/sparehash-cli/releases/download/v0.1.4/sparehash-cli_0.1.4_windows_amd64.zip) | 3.0 MB | `52a0cb9ce9da71e175c7ea746b867ed21cbadc9a259fe6e25ec70953dcba293e` |
 
-Checksums are in [`SHA256SUMS`](https://github.com/Sparehash/sparehash-cli/releases/download/v0.1.3/SHA256SUMS).
+macOS 12 or later, Linux and Windows with an x86-64 processor. ARM Linux and ARM Windows are not supported: there is no mining engine for them, so versions before 0.1.4 could be paired there but never mined.
+
+Checksums are in [`SHA256SUMS`](https://github.com/Sparehash/sparehash-cli/releases/download/v0.1.4/SHA256SUMS).
 
 ## Quick start
 
 ```sh
-tar xzf sparehash-cli_0.1.3_linux_amd64.tar.gz
-cd sparehash-cli-0.1.3-linux-amd64
+tar xzf sparehash-cli_0.1.4_linux_amd64.tar.gz
+cd sparehash-cli-0.1.4-linux-amd64
 
 ./sparehash-cli pair --accept-terms SH-XXXX-XXXX   # code from Dashboard → Devices
 ./sparehash-cli run                                # mine in the foreground (Ctrl-C to stop)
@@ -52,7 +52,7 @@ cd sparehash-cli-0.1.3-linux-amd64
 
 Running `sparehash-cli` with no arguments only prints the usage text. Nothing mines, and nothing connects to the network, until you pair with your own account (`pair --accept-terms`) and start `run`.
 
-Options for `pair` and `run`: `--cpu 25|50|75` (default 50), `--always` or `--idle-only`, `--name`, `--data-dir`. Guide: <https://sparehash.com/docs/headless>.
+Options for `pair` and `run`: `--cpu 25|50|75` (default 25; the Docker image sets 50), `--always` or `--idle-only`, `--name`, `--data-dir`. Guide: <https://sparehash.com/docs/headless>.
 
 ## Docker
 
@@ -62,7 +62,7 @@ docker run -d --name sparehash --restart unless-stopped --cpus 2 \
   -v sparehash:/data ghcr.io/sparehash/sparehash-cli:latest
 ```
 
-Multi-arch image (`linux/amd64`, `linux/arm64`): [`ghcr.io/sparehash/sparehash-cli`](https://github.com/orgs/Sparehash/packages/container/package/sparehash-cli).
+Image for `linux/amd64`: [`ghcr.io/sparehash/sparehash-cli`](https://github.com/orgs/Sparehash/packages/container/package/sparehash-cli).
 
 ## Links
 

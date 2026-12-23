@@ -13,6 +13,14 @@ let bin;
 try {
   bin = path.join(path.dirname(require.resolve(`${pkg}/package.json`)), "bin", exe);
 } catch {
+  // The systems the mining engine exists for; on others nothing is missing, there is nothing to install.
+  if (!["linux-x64", "win32-x64", "darwin-x64", "darwin-arm64"].includes(`${process.platform}-${process.arch}`)) {
+    console.error(
+      `sparehash-cli: SpareHash cannot mine on this computer (${process.platform}, ${process.arch}): there is no mining engine for it.\n` +
+        "It runs on Linux and Windows with an x86-64 processor and on macOS 12 or later."
+    );
+    process.exit(1);
+  }
   console.error(
     `sparehash-cli: no prebuilt binary for ${process.platform}/${process.arch} (package ${pkg} is not installed).\n` +
       "Reinstall without --no-optional, or download a build from https://github.com/Sparehash/sparehash-cli/releases"
